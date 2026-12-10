@@ -34,7 +34,7 @@ get_maintainer_data <- function(url =
     if ("consent_date" %in% names(df)) {
         df$consent_date <- as.Date(df$consent_date)  
         one_year_ago <- Sys.Date() - 365
-        df$needs_consent <- df$consent_date < one_year_ago
+        df$needs_consent <- df$consent_date <= one_year_ago
     } else {
         df$needs_consent <- NA  
     }    
