@@ -1,3 +1,12 @@
+CHANGES IN VERSION 1.2.0
+-------------------------
+
+BUG FIXES
+
+    o Sys.Date checks should be <= to be consistent with API
+    o Test check using all results in inaccurate count as maintainers could have
+    multiple and differing data for packages 
+
 CHANGES IN VERSION 0.99.0
 -------------------------
 
